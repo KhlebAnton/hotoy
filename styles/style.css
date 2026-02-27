@@ -920,6 +920,50 @@ section {
     color: #EFEEEA;
 
 }
+.label_checbox {
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    position: relative;
+    cursor: pointer;
+    color: #BFBEBB;
+    font-weight: 400;
+    
+}
+.label_checbox span {
+    margin-top: 5px;
+}
+.label_checbox input {
+    position: absolute;
+    z-index: -10;
+    opacity: 0;
+}
+.label_checbox a:hover {
+    color: var(--color-accent);
+}
+.label_checbox input:checked + .checbox-marker {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+.checbox-marker {
+    width: 30px;
+    flex-shrink: 0;
+    height: 30px;
+    border: 2px solid #BFBEBB;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.checbox-marker::before {
+    content: '✔';
+    color: var(--color-black);
+    font-size: 21px;
+    display: none;
+}
+.label_checbox input:checked + .checbox-marker::before {
+display: block;
+}
 @media (max-width:1800px) {
     .form {
         grid-template-columns: repeat(3, 1fr);
