@@ -1020,7 +1020,9 @@ section {
 }
 
 @media (max-width:1000px) {
-
+ .hero {
+    min-height: 80vh;
+ }
     .header_btn,
     .header_nav {
         display: none;
