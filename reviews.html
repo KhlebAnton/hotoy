@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="./styles/style.css">
-   
+
 </head>
 
 <body>
@@ -64,8 +64,8 @@
         </div>
     </header>
     <main class="main">
-        
-        <section class="reviews first_section" >
+
+        <section class="reviews first_section">
             <div class="container flex-column">
                 <h2 class="title">
                     Отзывы о нашей работе
@@ -160,7 +160,11 @@
                             </div>
                         </div>
                         <p>
-                            Хочу поделиться своим мнением о данной организации: оказался в ситуации , что необходимо было доставить груз в точку о которой ранее и не слышал, связался с сотрудником - Анастасией из компании Хотой Логистика, она меня успокоила , сказала: «не переживайте Алексей, все будет хорошо», и действительно, встретили мой груз , организовали хранение и быструю доставку до нужной точки. Спасибо огромное и процветания вашей организации…
+                            Хочу поделиться своим мнением о данной организации: оказался в ситуации , что необходимо
+                            было доставить груз в точку о которой ранее и не слышал, связался с сотрудником - Анастасией
+                            из компании Хотой Логистика, она меня успокоила , сказала: «не переживайте Алексей, все
+                            будет хорошо», и действительно, встретили мой груз , организовали хранение и быструю
+                            доставку до нужной точки. Спасибо огромное и процветания вашей организации…
                         </p>
                         <span class="reviews__item_author">Олег, Новосибирск</span>
                     </div>
@@ -192,31 +196,32 @@
             <div class="footer__content">
                 <div class="form_container" id="form">
                     <h2 class="title form_title">
-                        <span>Отдайте груз в надежные руки —</span> Приходите в Хотой
+                        <span>Уже работали с нами?.</span> Оставьте отзыв.
                     </h2>
-                    <form class="form">
-                        
-                        <label for="tel" class="label_hidden">Введите ваш телефон</label>
-                        <input type="text" name="tel" required placeholder="Ваш телефон">
+                    <form class="form form-reviews">
+                        <div class="form-reviews_wrapper">
+                            <label for="tel" class="label_hidden">Введите ваш телефон</label>
+                            <input type="text" name="tel" required placeholder="Ваш телефон">
 
-                        <label for="tel" class="label_hidden">Введите Ваше имя</label>
-                        <input type="text" name="name" required placeholder="Ваше имя">
+                            <label for="name" class="label_hidden">Введите Ваше имя</label>
+                            <input type="text" name="name" required placeholder="Ваше имя">
+                        </div>
+                        <div class="form-reviews_wrapper">
+                            <label for="review" class="label_hidden">Введите Ваш отзыв</label>
+                            <input type="text" name="review" required placeholder="Отзыв">
 
-                        <label for="tel" class="label_hidden">Введите Вес в килограммах</label>
-                        <input type="text" name="mass" required placeholder="Вес, кг">
+                             <button class="btn btn_primary btn_xl">Оставить отзыв</button>
+                        </div>
 
-                        <label for="tel" class="label_hidden">Введите Пункт загрузки</label>
-                        <input type="text" name="point_download" required placeholder="Пункт загрузки">
 
-                        <label for="tel" class="label_hidden">Введите Пункт выгрузки</label>
-                        <input type="text" name="point_unload" required placeholder="Пункт выгрузки">
 
-                        <button class="btn btn_primary btn_xl">Заказать расчет</button>
+                       
                         <label class="label_checbox">
                             <input type="checkbox" required name="policy">
                             <div class="checbox-marker"></div>
                             <span>
-                                Нажимая кнопку "Заказать расчет", вы соглашаетесь на <a href="#">обработку персональных данных</a>
+                                Нажимая кнопку "Заказать расчет", вы соглашаетесь на <a href="#">обработку персональных
+                                    данных</a>
                             </span>
                         </label>
                     </form>

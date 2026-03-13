@@ -1211,7 +1211,9 @@ section {
 .color-accent {
     color: var(--color-accent);
 }
-
+.color-gold {
+    color: #B9791F;
+}
 .section_blog__bg {
     position: absolute;
     z-index: -2;
@@ -1773,6 +1775,16 @@ section {
 .blog_images img {
     margin-bottom: 0;
 }
+.form-reviews {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+}
+.form-reviews_wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
 @media (max-width:1800px) {
     .form {
         grid-template-columns: repeat(3, 1fr);
@@ -1782,6 +1794,9 @@ section {
         display: grid;
         grid-template-columns: 1fr 1fr;
         max-width: 1100px;
+    }
+    .form-reviews {
+        grid-template-columns: 2fr 3fr;
     }
 }
 
@@ -1805,9 +1820,7 @@ section {
     }
 
 
-    .team__container {
-        flex-wrap: wrap;
-    }
+    
 
     .teams__container {
         grid-template-columns: repeat(3, 1fr);
@@ -1819,6 +1832,9 @@ section {
 
     .requisites__item {
         min-height: auto;
+    }
+    .form-reviews {
+        grid-template-columns: 1fr;
     }
 }
 
@@ -1845,7 +1861,9 @@ section {
     .map_container {
         grid-template-columns: 1fr 2fr;
     }
-
+.team__container {
+        flex-wrap: wrap;
+    }
 }
 
 @media (max-width:1200px) {
@@ -1921,6 +1939,7 @@ section {
     .blog__item {
         min-height: 477px;
     }
+    
 }
 
 @media (max-width:1000px) {
@@ -2177,6 +2196,9 @@ section {
     .blog_images img {
         margin: 0;
     }
+    .form-reviews {
+        grid-template-columns: 1fr;
+    }
 }
 
 @media (max-width:768px) {
@@ -2278,5 +2300,8 @@ section {
     .reviews__item_top {
         flex-direction: column-reverse;
         align-items: start;
+    }
+    .form-reviews_wrapper {
+        grid-template-columns: 1fr;
     }
 }
